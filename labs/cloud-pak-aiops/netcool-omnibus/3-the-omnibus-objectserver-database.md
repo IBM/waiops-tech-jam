@@ -167,7 +167,7 @@ Note that the `root` user referred to throughout this lab is the **ObjectServer*
 
     Create the user:
       ```sql
-      CREATE USER 'jdoe' FULL NAME 'John Doe' PASSWORD 'SecretPass123';
+      CREATE USER 'jdoe' FULL NAME 'John Doe' PASSWORD 'netcool';
       go
       ```
       

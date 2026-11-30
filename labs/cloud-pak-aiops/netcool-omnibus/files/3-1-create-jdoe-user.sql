@@ -1,4 +1,4 @@
-CREATE USER 'jdoe' FULL NAME 'John Doe' PASSWORD 'SecretPass123';
+CREATE USER 'jdoe' FULL NAME 'John Doe' PASSWORD 'netcool';
 go
 
 ALTER GROUP 'Netcool_OMNIbus_User' ASSIGN MEMBERS 'jdoe';
