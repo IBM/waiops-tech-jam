@@ -221,7 +221,7 @@ The `DEVICE_INVENTORY` table has the following structure:
    - **JDBC URL**: `jdbc:db2://localhost:50000/CMDB`
    - **JDBC Driver**: `com.ibm.db2.jcc.DB2Driver`
    - **Username**: `db2inst1`
-   - **Password**: `N3tc00l2024N3tc00l2024!`
+   - **Password**: `netcool123`
    - **Maximum SQL Connections**: `10`
 
    ![JDBC DSA configuration for CMDB](screenshots/2-2-task7-1.png)
